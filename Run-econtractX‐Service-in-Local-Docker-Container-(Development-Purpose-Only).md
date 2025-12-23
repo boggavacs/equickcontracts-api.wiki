@@ -1,4 +1,3 @@
-### Run econtractX-Service in Local Docker Container (Development Purpose Only)
 ### Assumptions:
 
 Docker and Docker Desktop (optional) are already installed and running on your local machine.
